@@ -9,6 +9,19 @@
     "geom:bbox":"3.30478,12.47575,3.30478,12.47575",
     "geom:latitude":12.47575,
     "geom:longitude":3.30478,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2445487",
+    "gn:asciiname":"Regi",
+    "gn:country_code":"NE",
+    "gn:dem":229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13562375,
+    "gn:latitude":12.47575,
+    "gn:longitude":3.30478,
+    "gn:modification_date":"2026-01-12",
+    "gn:name":"Regi",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051041 (Dosso), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13562375: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13562375"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050458,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Regi",
     "wof:parent_id":1092051041,
     "wof:placetype":"locality",

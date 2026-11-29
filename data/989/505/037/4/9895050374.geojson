@@ -9,6 +9,19 @@
     "geom:bbox":"5.0758,15.1453,5.0758,15.1453",
     "geom:latitude":15.1453,
     "geom:longitude":5.0758,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"2439375",
+    "gn:asciiname":"Samiatane",
+    "gn:country_code":"NE",
+    "gn:dem":376,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493479,
+    "gn:latitude":15.1453,
+    "gn:longitude":5.0758,
+    "gn:modification_date":"2022-08-23",
+    "gn:name":"Samiatane",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051813 (Tchin Tabaradene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493479: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493479"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050374,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Samiatane",
     "wof:parent_id":1092051813,
     "wof:placetype":"locality",

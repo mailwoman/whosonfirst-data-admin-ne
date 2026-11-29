@@ -9,6 +9,19 @@
     "geom:bbox":"1.10532,14.77029,1.10532,14.77029",
     "geom:latitude":14.77029,
     "geom:longitude":1.10532,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"11996016",
+    "gn:asciiname":"Garey Akoukou",
+    "gn:country_code":"NE",
+    "gn:dem":247,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156679,
+    "gn:latitude":14.77029,
+    "gn:longitude":1.10532,
+    "gn:modification_date":"2020-04-24",
+    "gn:name":"Garey Akoukou",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890429081 (Tillaberi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156679: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156679"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050315,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Garey Akoukou",
     "wof:parent_id":890429081,
     "wof:placetype":"locality",

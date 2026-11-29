@@ -9,6 +9,19 @@
     "geom:bbox":"1.58609,12.99779,1.58609,12.99779",
     "geom:latitude":12.99779,
     "geom:longitude":1.58609,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"11996029",
+    "gn:asciiname":"Singuitondi",
+    "gn:country_code":"NE",
+    "gn:dem":220,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12172741,
+    "gn:latitude":12.99779,
+    "gn:longitude":1.58609,
+    "gn:modification_date":"2020-06-20",
+    "gn:name":"Singuitondi",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051103 (Say), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12172741: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12172741"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050320,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Singuitondi",
     "wof:parent_id":1092051103,
     "wof:placetype":"locality",

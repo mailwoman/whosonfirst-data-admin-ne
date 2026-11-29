@@ -9,6 +9,18 @@
     "geom:bbox":"1.32353,12.84581,1.32353,12.84581",
     "geom:latitude":12.84581,
     "geom:longitude":1.32353,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Boni",
+    "gn:country_code":"NE",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11962242,
+    "gn:latitude":12.84581,
+    "gn:longitude":1.32353,
+    "gn:modification_date":"2018-10-21",
+    "gn:name":"Boni",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051103 (Say), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11962242: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11962242"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050300,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Boni",
     "wof:parent_id":1092051103,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"4.82697,15.22712,4.82697,15.22712",
     "geom:latitude":15.22712,
     "geom:longitude":4.82697,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"2439375",
+    "gn:asciiname":"Maggia",
+    "gn:country_code":"NE",
+    "gn:dem":312,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640153,
+    "gn:latitude":15.22712,
+    "gn:longitude":4.82697,
+    "gn:modification_date":"2023-11-26",
+    "gn:name":"Maggia",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051813 (Tchin Tabaradene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640153: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640153"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050428,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Maggia",
     "wof:parent_id":1092051813,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"7.6424,17.7457,7.6424,17.7457",
     "geom:latitude":17.7457,
     "geom:longitude":7.6424,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"8624001",
+    "gn:asciiname":"Tagaza",
+    "gn:country_code":"NE",
+    "gn:dem":468,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12522706,
+    "gn:latitude":17.7457,
+    "gn:longitude":7.6424,
+    "gn:modification_date":"2023-04-09",
+    "gn:name":"Tagaza",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421182277 (Tchighozerine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12522706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12522706"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050417,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Tagaza",
     "wof:parent_id":421182277,
     "wof:placetype":"locality",

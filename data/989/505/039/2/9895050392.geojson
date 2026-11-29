@@ -9,6 +9,19 @@
     "geom:bbox":"7.2776,13.12599,7.2776,13.12599",
     "geom:latitude":13.12599,
     "geom:longitude":7.2776,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8624180",
+    "gn:asciiname":"Karre I",
+    "gn:country_code":"NE",
+    "gn:dem":420,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495435,
+    "gn:latitude":13.12599,
+    "gn:longitude":7.2776,
+    "gn:modification_date":"2022-10-25",
+    "gn:name":"Karre I",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051007 (Madarounfa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495435: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495435"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050392,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Karre I",
     "wof:parent_id":1092051007,
     "wof:placetype":"locality",

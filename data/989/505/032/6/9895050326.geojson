@@ -9,6 +9,19 @@
     "geom:bbox":"6.8168,15.1472,6.8168,15.1472",
     "geom:latitude":15.1472,
     "geom:longitude":6.8168,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11996004",
+    "gn:asciiname":"Bermo",
+    "gn:country_code":"NE",
+    "gn:dem":406,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12189070,
+    "gn:latitude":15.1472,
+    "gn:longitude":6.8168,
+    "gn:modification_date":"2020-10-10",
+    "gn:name":"Bermo",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051663 (Dakoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12189070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12189070"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050326,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Bermo",
     "wof:parent_id":1092051663,
     "wof:placetype":"locality",

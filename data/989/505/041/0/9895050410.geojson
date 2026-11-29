@@ -9,6 +9,19 @@
     "geom:bbox":"6.63936,13.54958,6.63936,13.54958",
     "geom:latitude":13.54958,
     "geom:longitude":6.63936,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8299475",
+    "gn:asciiname":"Garin Dan Kande",
+    "gn:country_code":"NE",
+    "gn:dem":349,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503754,
+    "gn:latitude":13.54958,
+    "gn:longitude":6.63936,
+    "gn:modification_date":"2023-01-07",
+    "gn:name":"Garin Dan Kande",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051229 (Guidan roumji), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503754: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503754"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050410,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Garin Dan Kande",
     "wof:parent_id":1092051229,
     "wof:placetype":"locality",

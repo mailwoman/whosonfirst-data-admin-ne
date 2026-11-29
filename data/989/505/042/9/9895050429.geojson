@@ -9,6 +9,19 @@
     "geom:bbox":"5.0907,15.54339,5.0907,15.54339",
     "geom:latitude":15.54339,
     "geom:longitude":5.0907,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"11996028",
+    "gn:asciiname":"Tazeif",
+    "gn:country_code":"NE",
+    "gn:dem":391,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640155,
+    "gn:latitude":15.54339,
+    "gn:longitude":5.0907,
+    "gn:modification_date":"2023-11-26",
+    "gn:name":"Tazeif",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051813 (Tchin Tabaradene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640155: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640155"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050429,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Tazeif",
     "wof:parent_id":1092051813,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"0.21349,14.6843,0.21349,14.6843",
     "geom:latitude":14.6843,
     "geom:longitude":0.21349,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Kel-Tafades",
+    "gn:country_code":"NE",
+    "gn:dem":249,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12276854,
+    "gn:latitude":14.6843,
+    "gn:longitude":0.21349,
+    "gn:modification_date":"2021-08-15",
+    "gn:name":"Kel-Tafad\u00e8s",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85675265 (Tillab\u00e9ri), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12276854: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12276854"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092443,
-    "wof:lastmodified":1795746186,
+    "wof:lastmodified":1795932980,
     "wof:name":"Kel-Tafad\u00e8s",
     "wof:parent_id":85675265,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"6.3291,16.03662,6.3291,16.03662",
     "geom:latitude":16.03662,
     "geom:longitude":6.3291,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"8624181",
+    "gn:asciiname":"Adagai",
+    "gn:country_code":"NE",
+    "gn:dem":459,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495518,
+    "gn:latitude":16.03662,
+    "gn:longitude":6.3291,
+    "gn:modification_date":"2022-10-29",
+    "gn:name":"Adagai",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051813 (Tchin Tabaradene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495518: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495518"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050397,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Adagai",
     "wof:parent_id":1092051813,
     "wof:placetype":"locality",

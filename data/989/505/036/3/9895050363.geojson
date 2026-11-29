@@ -9,6 +9,19 @@
     "geom:bbox":"5.28,14.96,5.28,14.96",
     "geom:latitude":14.96,
     "geom:longitude":5.28,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"11996030",
+    "gn:asciiname":"Kourdaou",
+    "gn:country_code":"NE",
+    "gn:dem":400,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12492634,
+    "gn:latitude":14.96,
+    "gn:longitude":5.28,
+    "gn:modification_date":"2022-07-09",
+    "gn:name":"Kourdaou",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051609 (Tahoua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12492634: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12492634"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050363,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Kourdaou",
     "wof:parent_id":1092051609,
     "wof:placetype":"locality",

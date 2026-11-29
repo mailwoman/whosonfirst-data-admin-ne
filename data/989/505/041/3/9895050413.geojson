@@ -9,6 +9,19 @@
     "geom:bbox":"6.23033,13.692,6.23033,13.692",
     "geom:latitude":13.692,
     "geom:longitude":6.23033,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"2441528",
+    "gn:asciiname":"Guidan Harou",
+    "gn:country_code":"NE",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12519597,
+    "gn:latitude":13.692,
+    "gn:longitude":6.23033,
+    "gn:modification_date":"2023-04-02",
+    "gn:name":"Guidan Harou",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051329 (Madaoua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12519597: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12519597"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050413,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Guidan Harou",
     "wof:parent_id":1092051329,
     "wof:placetype":"locality",

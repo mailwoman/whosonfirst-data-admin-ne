@@ -9,6 +9,19 @@
     "geom:bbox":"3.23556,12.06231,3.23556,12.06231",
     "geom:latitude":12.06231,
     "geom:longitude":3.23556,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2444487",
+    "gn:asciiname":"Tounga Goumbi",
+    "gn:country_code":"NE",
+    "gn:dem":152,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13405849,
+    "gn:latitude":12.06231,
+    "gn:longitude":3.23556,
+    "gn:modification_date":"2025-07-09",
+    "gn:name":"Tounga Goumbi",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092050969 (Gaya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405849: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405849"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050451,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Tounga Goumbi",
     "wof:parent_id":1092050969,
     "wof:placetype":"locality",

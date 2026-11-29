@@ -9,6 +9,19 @@
     "geom:bbox":"4.684,15.85,4.684,15.85",
     "geom:latitude":15.85,
     "geom:longitude":4.684,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"11996028",
+    "gn:asciiname":"Aderzagren",
+    "gn:country_code":"NE",
+    "gn:dem":341,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12718489,
+    "gn:latitude":15.85,
+    "gn:longitude":4.684,
+    "gn:modification_date":"2024-01-14",
+    "gn:name":"Aderzagren",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051813 (Tchin Tabaradene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12718489: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12718489"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050434,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Aderzagren",
     "wof:parent_id":1092051813,
     "wof:placetype":"locality",

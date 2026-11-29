@@ -9,6 +9,18 @@
     "geom:bbox":"0.45193,13.90608,0.45193,13.90608",
     "geom:latitude":13.90608,
     "geom:longitude":0.45193,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Oussaltan-Dongobe",
+    "gn:country_code":"NE",
+    "gn:dem":262,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12420980,
+    "gn:latitude":13.90608,
+    "gn:longitude":0.45193,
+    "gn:modification_date":"2022-02-12",
+    "gn:name":"Oussaltan-Dongob\u00e9",
+    "gn:timezone":"Africa/Ouagadougou",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85675265 (Tillab\u00e9ri), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12420980: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12420980"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895092444,
-    "wof:lastmodified":1795746186,
+    "wof:lastmodified":1795932980,
     "wof:name":"Oussaltan-Dongob\u00e9",
     "wof:parent_id":85675265,
     "wof:placetype":"locality",

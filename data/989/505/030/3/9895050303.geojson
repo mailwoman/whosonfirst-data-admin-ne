@@ -9,6 +9,19 @@
     "geom:bbox":"12.36908,13.12275,12.36908,13.12275",
     "geom:latitude":13.12275,
     "geom:longitude":12.36908,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2445703",
+    "gn:asciiname":"Matawaliri",
+    "gn:country_code":"NE",
+    "gn:dem":309,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12021847,
+    "gn:latitude":13.12275,
+    "gn:longitude":12.36908,
+    "gn:modification_date":"2019-01-13",
+    "gn:name":"Matawaliri",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051245 (Diffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12021847: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12021847"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050303,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Matawaliri",
     "wof:parent_id":1092051245,
     "wof:placetype":"locality",

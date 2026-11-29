@@ -9,6 +9,19 @@
     "geom:bbox":"7.29265,14.94256,7.29265,14.94256",
     "geom:latitude":14.94256,
     "geom:longitude":7.29265,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"11996004",
+    "gn:asciiname":"Woursena",
+    "gn:country_code":"NE",
+    "gn:dem":427,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12503604,
+    "gn:latitude":14.94256,
+    "gn:longitude":7.29265,
+    "gn:modification_date":"2022-12-28",
+    "gn:name":"Woursena",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051663 (Dakoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12503604: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503604"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050408,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Woursena",
     "wof:parent_id":1092051663,
     "wof:placetype":"locality",

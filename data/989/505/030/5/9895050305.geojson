@@ -9,6 +9,19 @@
     "geom:bbox":"1.43053,12.78995,1.43053,12.78995",
     "geom:latitude":12.78995,
     "geom:longitude":1.43053,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"11996029",
+    "gn:asciiname":"Djandjergou",
+    "gn:country_code":"NE",
+    "gn:dem":269,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12036262,
+    "gn:latitude":12.78995,
+    "gn:longitude":1.43053,
+    "gn:modification_date":"2019-04-07",
+    "gn:name":"Djandjergou",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051103 (Say), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12036262: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12036262"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050305,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Djandjergou",
     "wof:parent_id":1092051103,
     "wof:placetype":"locality",

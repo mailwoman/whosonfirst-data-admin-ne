@@ -9,6 +9,18 @@
     "geom:bbox":"7.022,15.1452,7.022,15.1452",
     "geom:latitude":15.1452,
     "geom:longitude":7.022,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Emoulas",
+    "gn:country_code":"NE",
+    "gn:dem":405,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":6823342,
+    "gn:latitude":15.1452,
+    "gn:longitude":7.022,
+    "gn:modification_date":"2019-08-27",
+    "gn:name":"Emoulas",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051663 (Dakoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 6823342: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/6823342"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050293,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Emoulas",
     "wof:parent_id":1092051663,
     "wof:placetype":"locality",

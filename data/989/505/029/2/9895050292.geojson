@@ -9,6 +9,18 @@
     "geom:bbox":"6.7098,15.3736,6.7098,15.3736",
     "geom:latitude":15.3736,
     "geom:longitude":6.7098,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Abouhaya",
+    "gn:country_code":"NE",
+    "gn:dem":437,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2448194,
+    "gn:latitude":15.3736,
+    "gn:longitude":6.7098,
+    "gn:modification_date":"2022-06-23",
+    "gn:name":"Abouhaya",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051663 (Dakoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2448194: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2448194"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050292,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Abouhaya",
     "wof:parent_id":1092051663,
     "wof:placetype":"locality",

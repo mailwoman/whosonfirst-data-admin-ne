@@ -9,6 +9,19 @@
     "geom:bbox":"1.27493,14.43273,1.27493,14.43273",
     "geom:latitude":14.43273,
     "geom:longitude":1.27493,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"8334576",
+    "gn:asciiname":"Doukou Makani",
+    "gn:country_code":"NE",
+    "gn:dem":252,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547178,
+    "gn:latitude":14.43273,
+    "gn:longitude":1.27493,
+    "gn:modification_date":"2023-07-22",
+    "gn:name":"Doukou Makani",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890429081 (Tillaberi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547178"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050421,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Doukou Makani",
     "wof:parent_id":890429081,
     "wof:placetype":"locality",

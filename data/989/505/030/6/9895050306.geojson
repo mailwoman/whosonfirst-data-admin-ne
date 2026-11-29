@@ -9,6 +9,19 @@
     "geom:bbox":"0.91861,14.85831,0.91861,14.85831",
     "geom:latitude":14.85831,
     "geom:longitude":0.91861,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"11996016",
+    "gn:asciiname":"Watta Koira",
+    "gn:country_code":"NE",
+    "gn:dem":251,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12104714,
+    "gn:latitude":14.85831,
+    "gn:longitude":0.91861,
+    "gn:modification_date":"2019-11-24",
+    "gn:name":"Watta Koira",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890429081 (Tillaberi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12104714: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12104714"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050306,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Watta Koira",
     "wof:parent_id":890429081,
     "wof:placetype":"locality",

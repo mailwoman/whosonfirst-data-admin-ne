@@ -9,6 +9,19 @@
     "geom:bbox":"3.29873,12.01266,3.29873,12.01266",
     "geom:latitude":12.01266,
     "geom:longitude":3.29873,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2444487",
+    "gn:asciiname":"Haouhanga",
+    "gn:country_code":"NE",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12494838,
+    "gn:latitude":12.01266,
+    "gn:longitude":3.29873,
+    "gn:modification_date":"2022-09-28",
+    "gn:name":"Haouhanga",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092050969 (Gaya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12494838: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12494838"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050385,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Haouhanga",
     "wof:parent_id":1092050969,
     "wof:placetype":"locality",
