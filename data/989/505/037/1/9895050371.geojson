@@ -9,6 +9,19 @@
     "geom:bbox":"6.6193,13.4369,6.6193,13.4369",
     "geom:latitude":13.4369,
     "geom:longitude":6.6193,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8299475",
+    "gn:asciiname":"Garin Mantaou",
+    "gn:country_code":"NE",
+    "gn:dem":356,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493239,
+    "gn:latitude":13.4369,
+    "gn:longitude":6.6193,
+    "gn:modification_date":"2022-08-06",
+    "gn:name":"Garin Mantaou",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051229 (Guidan roumji), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493239: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493239"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050371,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Garin Mantaou",
     "wof:parent_id":1092051229,
     "wof:placetype":"locality",

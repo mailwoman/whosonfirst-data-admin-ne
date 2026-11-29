@@ -9,6 +9,19 @@
     "geom:bbox":"5.08208,15.70844,5.08208,15.70844",
     "geom:latitude":15.70844,
     "geom:longitude":5.08208,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"2438973",
+    "gn:asciiname":"Akayasso",
+    "gn:country_code":"NE",
+    "gn:dem":377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156375,
+    "gn:latitude":15.70844,
+    "gn:longitude":5.08208,
+    "gn:modification_date":"2020-04-19",
+    "gn:name":"Akayasso",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051813 (Tchin Tabaradene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156375: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156375"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050311,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Akayasso",
     "wof:parent_id":1092051813,
     "wof:placetype":"locality",

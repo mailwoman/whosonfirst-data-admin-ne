@@ -9,6 +9,19 @@
     "geom:bbox":"7.31037,13.1274,7.31037,13.1274",
     "geom:latitude":13.1274,
     "geom:longitude":7.31037,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8624180",
+    "gn:asciiname":"Karre II",
+    "gn:country_code":"NE",
+    "gn:dem":432,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12123480,
+    "gn:latitude":13.1274,
+    "gn:longitude":7.31037,
+    "gn:modification_date":"2020-02-02",
+    "gn:name":"Karre II",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051007 (Madarounfa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12123480: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12123480"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050309,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Karre II",
     "wof:parent_id":1092051007,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"4.7225,15.3774,4.7225,15.3774",
     "geom:latitude":15.3774,
     "geom:longitude":4.7225,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"11996028",
+    "gn:asciiname":"Tabalolt I",
+    "gn:country_code":"NE",
+    "gn:dem":347,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493243,
+    "gn:latitude":15.3774,
+    "gn:longitude":4.7225,
+    "gn:modification_date":"2022-08-06",
+    "gn:name":"Tabalolt I",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051813 (Tchin Tabaradene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493243: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493243"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050373,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Tabalolt I",
     "wof:parent_id":1092051813,
     "wof:placetype":"locality",

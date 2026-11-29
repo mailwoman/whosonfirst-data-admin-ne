@@ -9,6 +9,19 @@
     "geom:bbox":"9.34836,12.86912,9.34836,12.86912",
     "geom:latitude":12.86912,
     "geom:longitude":9.34836,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11996018",
+    "gn:asciiname":"Moutoun Da Aboki",
+    "gn:country_code":"NE",
+    "gn:dem":354,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493480,
+    "gn:latitude":12.86912,
+    "gn:longitude":9.34836,
+    "gn:modification_date":"2022-08-23",
+    "gn:name":"Moutoun Da Aboki",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051133 (Magaria), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493480: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493480"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050375,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Moutoun Da Aboki",
     "wof:parent_id":1092051133,
     "wof:placetype":"locality",

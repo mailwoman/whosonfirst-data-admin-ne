@@ -9,6 +9,19 @@
     "geom:bbox":"3.51492,12.03478,3.51492,12.03478",
     "geom:latitude":12.03478,
     "geom:longitude":3.51492,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2444487",
+    "gn:asciiname":"Toudoun Wada",
+    "gn:country_code":"NE",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12501401,
+    "gn:latitude":12.03478,
+    "gn:longitude":3.51492,
+    "gn:modification_date":"2022-12-18",
+    "gn:name":"Toudoun Wada",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092050969 (Gaya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12501401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12501401"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050405,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Toudoun Wada",
     "wof:parent_id":1092050969,
     "wof:placetype":"locality",

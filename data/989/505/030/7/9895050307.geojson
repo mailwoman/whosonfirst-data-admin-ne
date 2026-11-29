@@ -9,6 +9,19 @@
     "geom:bbox":"4.0589,15.771,4.0589,15.771",
     "geom:latitude":15.771,
     "geom:longitude":4.0589,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"11996028",
+    "gn:asciiname":"Agando",
+    "gn:country_code":"NE",
+    "gn:dem":301,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12122572,
+    "gn:latitude":15.771,
+    "gn:longitude":4.0589,
+    "gn:modification_date":"2020-01-19",
+    "gn:name":"Agando",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051813 (Tchin Tabaradene), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12122572: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12122572"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050307,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Agando",
     "wof:parent_id":1092051813,
     "wof:placetype":"locality",

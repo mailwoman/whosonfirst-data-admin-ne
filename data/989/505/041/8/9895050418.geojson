@@ -9,6 +9,19 @@
     "geom:bbox":"3.0444,13.5702,3.0444,13.5702",
     "geom:latitude":13.5702,
     "geom:longitude":3.0444,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"11204211",
+    "gn:asciiname":"Koubou Kouara Djerma",
+    "gn:country_code":"NE",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12522782,
+    "gn:latitude":13.5702,
+    "gn:longitude":3.0444,
+    "gn:modification_date":"2023-04-12",
+    "gn:name":"Koubou Kouara Djerma",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051075 (Birni N'Gaoure), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12522782: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12522782"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050418,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Koubou Kouara Djerma",
     "wof:parent_id":1092051075,
     "wof:placetype":"locality",

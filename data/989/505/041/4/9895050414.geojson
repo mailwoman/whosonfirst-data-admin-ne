@@ -9,6 +9,19 @@
     "geom:bbox":"6.26202,13.68535,6.26202,13.68535",
     "geom:latitude":13.68535,
     "geom:longitude":6.26202,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"2441528",
+    "gn:asciiname":"Kartaguiri",
+    "gn:country_code":"NE",
+    "gn:dem":310,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12519598,
+    "gn:latitude":13.68535,
+    "gn:longitude":6.26202,
+    "gn:modification_date":"2023-04-02",
+    "gn:name":"Kartaguiri",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051329 (Madaoua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12519598: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12519598"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050414,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Kartaguiri",
     "wof:parent_id":1092051329,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"1.07239,14.73064,1.07239,14.73064",
     "geom:latitude":14.73064,
     "geom:longitude":1.07239,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Tidikitan",
+    "gn:country_code":"NE",
+    "gn:dem":251,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11906119,
+    "gn:latitude":14.73064,
+    "gn:longitude":1.07239,
+    "gn:modification_date":"2018-08-06",
+    "gn:name":"Tidikitan",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 890429081 (Tillaberi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11906119: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11906119"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895050299,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Tidikitan",
     "wof:parent_id":890429081,
     "wof:placetype":"locality",

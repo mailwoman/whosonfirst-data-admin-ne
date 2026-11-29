@@ -9,6 +9,19 @@
     "geom:bbox":"3.2661,12.028,3.2661,12.028",
     "geom:latitude":12.028,
     "geom:longitude":3.2661,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2444487",
+    "gn:asciiname":"Darfou Tounga",
+    "gn:country_code":"NE",
+    "gn:dem":145,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12688791,
+    "gn:latitude":12.028,
+    "gn:longitude":3.2661,
+    "gn:modification_date":"2023-12-26",
+    "gn:name":"Darfou Tounga",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092050969 (Gaya), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688791: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688791"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050433,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Darfou Tounga",
     "wof:parent_id":1092050969,
     "wof:placetype":"locality",

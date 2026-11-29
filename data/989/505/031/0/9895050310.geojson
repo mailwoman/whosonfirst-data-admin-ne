@@ -9,6 +9,19 @@
     "geom:bbox":"12.36001,13.17594,12.36001,13.17594",
     "geom:latitude":13.17594,
     "geom:longitude":12.36001,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2445703",
+    "gn:asciiname":"Kouble N'Gourtoua",
+    "gn:country_code":"NE",
+    "gn:dem":317,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12129122,
+    "gn:latitude":13.17594,
+    "gn:longitude":12.36001,
+    "gn:modification_date":"2020-02-22",
+    "gn:name":"Koubl\u00e9 N'Gourtoua",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051245 (Diffa), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12129122: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12129122"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050310,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Koubl\u00e9 N'Gourtoua",
     "wof:parent_id":1092051245,
     "wof:placetype":"locality",

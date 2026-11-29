@@ -9,6 +9,19 @@
     "geom:bbox":"6.19546,13.70181,6.19546,13.70181",
     "geom:latitude":13.70181,
     "geom:longitude":6.19546,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"2441528",
+    "gn:asciiname":"Kolingo",
+    "gn:country_code":"NE",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12519599,
+    "gn:latitude":13.70181,
+    "gn:longitude":6.19546,
+    "gn:modification_date":"2023-04-02",
+    "gn:name":"Kolingo",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051329 (Madaoua), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12519599: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12519599"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050415,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Kolingo",
     "wof:parent_id":1092051329,
     "wof:placetype":"locality",

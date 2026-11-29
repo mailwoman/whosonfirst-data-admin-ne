@@ -9,6 +9,19 @@
     "geom:bbox":"0.79,14.92,0.79,14.92",
     "geom:latitude":14.92,
     "geom:longitude":0.79,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"11996016",
+    "gn:asciiname":"Bangoume",
+    "gn:country_code":"NE",
+    "gn:dem":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12534814,
+    "gn:latitude":14.92,
+    "gn:longitude":0.79,
+    "gn:modification_date":"2023-06-04",
+    "gn:name":"Bangoume",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890429081 (Tillaberi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12534814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12534814"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050419,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Bangoume",
     "wof:parent_id":890429081,
     "wof:placetype":"locality",

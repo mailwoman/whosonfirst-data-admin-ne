@@ -9,6 +9,19 @@
     "geom:bbox":"6.61601,13.48392,6.61601,13.48392",
     "geom:latitude":13.48392,
     "geom:longitude":6.61601,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8299475",
+    "gn:asciiname":"Mai Rounfa",
+    "gn:country_code":"NE",
+    "gn:dem":353,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12491945,
+    "gn:latitude":13.48392,
+    "gn:longitude":6.61601,
+    "gn:modification_date":"2022-06-23",
+    "gn:name":"Ma\u00ef Rounfa",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051229 (Guidan roumji), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12491945: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12491945"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050351,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Ma\u00ef Rounfa",
     "wof:parent_id":1092051229,
     "wof:placetype":"locality",

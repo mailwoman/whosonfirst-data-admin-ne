@@ -9,6 +9,19 @@
     "geom:bbox":"13.2867,14.3359,13.2867,14.3359",
     "geom:latitude":14.3359,
     "geom:longitude":13.2867,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"2440494",
+    "gn:asciiname":"Bijouram",
+    "gn:country_code":"NE",
+    "gn:dem":285,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12233217,
+    "gn:latitude":14.3359,
+    "gn:longitude":13.2867,
+    "gn:modification_date":"2021-04-23",
+    "gn:name":"Bijouram",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051781 (N'Guigmi), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12233217: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12233217"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050334,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Bijouram",
     "wof:parent_id":1092051781,
     "wof:placetype":"locality",

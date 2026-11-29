@@ -9,6 +9,19 @@
     "geom:bbox":"1.77584,14.22055,1.77584,14.22055",
     "geom:latitude":14.22055,
     "geom:longitude":1.77584,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"2440370",
+    "gn:asciiname":"Kome Koukou",
+    "gn:country_code":"NE",
+    "gn:dem":280,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495697,
+    "gn:latitude":14.22055,
+    "gn:longitude":1.77584,
+    "gn:modification_date":"2022-11-20",
+    "gn:name":"Kome Koukou",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051633 (Ouallam), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495697: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495697"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050400,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Kome Koukou",
     "wof:parent_id":1092051633,
     "wof:placetype":"locality",

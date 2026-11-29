@@ -9,6 +9,19 @@
     "geom:bbox":"3.67233,13.55739,3.67233,13.55739",
     "geom:latitude":13.55739,
     "geom:longitude":3.67233,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"2441629",
+    "gn:asciiname":"Tombo Kaina",
+    "gn:country_code":"NE",
+    "gn:dem":238,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640149,
+    "gn:latitude":13.55739,
+    "gn:longitude":3.67233,
+    "gn:modification_date":"2023-11-26",
+    "gn:name":"Tombo Kaina",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051273 (Loga), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640149: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640149"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050425,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Tombo Kaina",
     "wof:parent_id":1092051273,
     "wof:placetype":"locality",

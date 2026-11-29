@@ -9,6 +9,19 @@
     "geom:bbox":"9.11026,12.85343,9.11026,12.85343",
     "geom:latitude":12.85343,
     "geom:longitude":9.11026,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"11204206",
+    "gn:asciiname":"Rouwan Sarki",
+    "gn:country_code":"NE",
+    "gn:dem":369,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440401,
+    "gn:latitude":12.85343,
+    "gn:longitude":9.11026,
+    "gn:modification_date":"2022-03-02",
+    "gn:name":"Rouwan Sarki",
+    "gn:timezone":"Africa/Niamey",
     "iso:country":"NE",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1092051133 (Magaria), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440401: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440401"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895050343,
-    "wof:lastmodified":1795735073,
+    "wof:lastmodified":1795932980,
     "wof:name":"Rouwan Sarki",
     "wof:parent_id":1092051133,
     "wof:placetype":"locality",
